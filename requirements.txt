@@ -1,0 +1,2 @@
+# No third-party dependencies — Python 3.10+ standard library only.
+# (urllib, json, math, datetime, argparse)
